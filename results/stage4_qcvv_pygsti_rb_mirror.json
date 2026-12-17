@@ -1,0 +1,994 @@
+{
+  "timestamp_utc": "2026-12-17T15:46:46.039250+00:00",
+  "api_base": "https://api.ojanvu.com",
+  "device_id": "qpu_254f9eac3455",
+  "total_runtime_s": 237.79,
+  "sub_4_1_pygsti_gst": {
+    "pygsti_version": "0.10.2",
+    "modelpack": "smq1Q_XY",
+    "gst_mode": "CPTP",
+    "max_max_length": 1,
+    "num_circuits": 56,
+    "shots_per_circuit": 40,
+    "gates": {
+      "Gxpi2:0": {
+        "entanglement_fidelity": 0.999853,
+        "process_infidelity": 0.000147,
+        "half_diamond_norm": 0.012134,
+        "jamiolkowski_trace_dist": 0.012134,
+        "frobenius_dist": 0.03432
+      },
+      "Gypi2:0": {
+        "entanglement_fidelity": 0.999895,
+        "process_infidelity": 0.000105,
+        "half_diamond_norm": 0.010252,
+        "jamiolkowski_trace_dist": 0.010252,
+        "frobenius_dist": 0.028997
+      }
+    },
+    "prep_fidelity": 0.999548,
+    "povm_fidelity": 0.999853,
+    "two_delta_logl": 36.8014,
+    "dof": 12,
+    "reduced_two_delta_logl": 3.0668,
+    "circuits": [
+      {
+        "idx": 1,
+        "circuit": "({})@(0)",
+        "job_id": "oj_job_2caba69a5c2d4285",
+        "counts": {
+          "0": 40,
+          "1": 0
+        },
+        "wall_s": 2.3
+      },
+      {
+        "idx": 2,
+        "circuit": "({})Gxpi2:0@(0)",
+        "job_id": "oj_job_9277479112b64369",
+        "counts": {
+          "0": 20,
+          "1": 20
+        },
+        "wall_s": 2.77
+      },
+      {
+        "idx": 3,
+        "circuit": "({})Gypi2:0@(0)",
+        "job_id": "oj_job_071a920cad2a4e84",
+        "counts": {
+          "0": 23,
+          "1": 17
+        },
+        "wall_s": 2.179
+      },
+      {
+        "idx": 4,
+        "circuit": "({})Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_03113cadb3ef4cee",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 1.912
+      },
+      {
+        "idx": 5,
+        "circuit": "({})Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_90bb36b9b51b4d95",
+        "counts": {
+          "0": 24,
+          "1": 16
+        },
+        "wall_s": 2.434
+      },
+      {
+        "idx": 6,
+        "circuit": "({})Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_22bdccd4b8114715",
+        "counts": {
+          "0": 26,
+          "1": 14
+        },
+        "wall_s": 2.688
+      },
+      {
+        "idx": 7,
+        "circuit": "Gxpi2:0({})Gypi2:0@(0)",
+        "job_id": "oj_job_43ce4d8938714d82",
+        "counts": {
+          "0": 23,
+          "1": 17
+        },
+        "wall_s": 2.595
+      },
+      {
+        "idx": 8,
+        "circuit": "Gxpi2:0({})Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_e19a872212e5467b",
+        "counts": {
+          "0": 40,
+          "1": 0
+        },
+        "wall_s": 2.011
+      },
+      {
+        "idx": 9,
+        "circuit": "Gxpi2:0({})Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_d1a97c8f86124c82",
+        "counts": {
+          "0": 23,
+          "1": 17
+        },
+        "wall_s": 2.51
+      },
+      {
+        "idx": 10,
+        "circuit": "Gypi2:0({})Gxpi2:0@(0)",
+        "job_id": "oj_job_6af679352c594bc5",
+        "counts": {
+          "0": 21,
+          "1": 19
+        },
+        "wall_s": 1.839
+      },
+      {
+        "idx": 11,
+        "circuit": "Gypi2:0({})Gypi2:0@(0)",
+        "job_id": "oj_job_968f8e218db44b9b",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 2.004
+      },
+      {
+        "idx": 12,
+        "circuit": "Gypi2:0({})Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_e2fd51a294264aa9",
+        "counts": {
+          "0": 24,
+          "1": 16
+        },
+        "wall_s": 2.036
+      },
+      {
+        "idx": 13,
+        "circuit": "Gypi2:0({})Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_f7f0f44ee47d4605",
+        "counts": {
+          "0": 17,
+          "1": 23
+        },
+        "wall_s": 2.16
+      },
+      {
+        "idx": 14,
+        "circuit": "Gypi2:0({})Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_e13166ba23954aa3",
+        "counts": {
+          "0": 40,
+          "1": 0
+        },
+        "wall_s": 2.15
+      },
+      {
+        "idx": 15,
+        "circuit": "Gxpi2:0Gxpi2:0({})Gypi2:0@(0)",
+        "job_id": "oj_job_e6cb9a80fd944077",
+        "counts": {
+          "0": 22,
+          "1": 18
+        },
+        "wall_s": 2.269
+      },
+      {
+        "idx": 16,
+        "circuit": "Gxpi2:0Gxpi2:0({})Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_078cec26c984406f",
+        "counts": {
+          "0": 21,
+          "1": 19
+        },
+        "wall_s": 2.174
+      },
+      {
+        "idx": 17,
+        "circuit": "Gxpi2:0Gxpi2:0({})Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_55173ffa69b34c6a",
+        "counts": {
+          "0": 27,
+          "1": 13
+        },
+        "wall_s": 2.075
+      },
+      {
+        "idx": 18,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0({})Gypi2:0@(0)",
+        "job_id": "oj_job_db713ceb27e54d8a",
+        "counts": {
+          "0": 19,
+          "1": 21
+        },
+        "wall_s": 3.726
+      },
+      {
+        "idx": 19,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0({})Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_6f77d19880ff44c1",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 2.457
+      },
+      {
+        "idx": 20,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0({})Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_ee5a5234eb7c444b",
+        "counts": {
+          "0": 20,
+          "1": 20
+        },
+        "wall_s": 1.842
+      },
+      {
+        "idx": 21,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0({})Gxpi2:0@(0)",
+        "job_id": "oj_job_6b0997208e964dbe",
+        "counts": {
+          "0": 19,
+          "1": 21
+        },
+        "wall_s": 1.851
+      },
+      {
+        "idx": 22,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0({})Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_4ea6836b71f94ca0",
+        "counts": {
+          "0": 22,
+          "1": 18
+        },
+        "wall_s": 2.145
+      },
+      {
+        "idx": 23,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0({})Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_ca41472e6fe44085",
+        "counts": {
+          "0": 21,
+          "1": 19
+        },
+        "wall_s": 2.147
+      },
+      {
+        "idx": 24,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0({})Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_f8faea737e2b4a0b",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 2.052
+      },
+      {
+        "idx": 25,
+        "circuit": "Gypi2:0(Gxpi2:0)Gypi2:0@(0)",
+        "job_id": "oj_job_3cbd07234eb74380",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 2.041
+      },
+      {
+        "idx": 26,
+        "circuit": "Gypi2:0(Gxpi2:0)Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_bc8e99429c9b4317",
+        "counts": {
+          "0": 18,
+          "1": 22
+        },
+        "wall_s": 2.041
+      },
+      {
+        "idx": 27,
+        "circuit": "Gypi2:0(Gxpi2:0)Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_e5aa598bb27c44f1",
+        "counts": {
+          "0": 40,
+          "1": 0
+        },
+        "wall_s": 2.501
+      },
+      {
+        "idx": 28,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0(Gxpi2:0)Gypi2:0@(0)",
+        "job_id": "oj_job_6b4e4df2722c4b0c",
+        "counts": {
+          "0": 21,
+          "1": 19
+        },
+        "wall_s": 2.216
+      },
+      {
+        "idx": 29,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0(Gxpi2:0)Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_b2fafd81864f423d",
+        "counts": {
+          "0": 23,
+          "1": 17
+        },
+        "wall_s": 2.766
+      },
+      {
+        "idx": 30,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0(Gxpi2:0)Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_102184a72d634e9d",
+        "counts": {
+          "0": 23,
+          "1": 17
+        },
+        "wall_s": 2.768
+      },
+      {
+        "idx": 31,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0(Gxpi2:0)Gypi2:0@(0)",
+        "job_id": "oj_job_f121222332094575",
+        "counts": {
+          "0": 40,
+          "1": 0
+        },
+        "wall_s": 2.045
+      },
+      {
+        "idx": 32,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0(Gxpi2:0)Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_414bda68c34047c8",
+        "counts": {
+          "0": 23,
+          "1": 17
+        },
+        "wall_s": 2.652
+      },
+      {
+        "idx": 33,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0(Gxpi2:0)Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_a5d37755ae2e4c70",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 2.667
+      },
+      {
+        "idx": 34,
+        "circuit": "Gxpi2:0(Gypi2:0)Gxpi2:0@(0)",
+        "job_id": "oj_job_d474cc2fef174245",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 2.25
+      },
+      {
+        "idx": 35,
+        "circuit": "Gxpi2:0(Gypi2:0)Gypi2:0@(0)",
+        "job_id": "oj_job_77267e7c31214eee",
+        "counts": {
+          "0": 25,
+          "1": 15
+        },
+        "wall_s": 2.26
+      },
+      {
+        "idx": 36,
+        "circuit": "Gxpi2:0(Gypi2:0)Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_ee7d6001daf04379",
+        "counts": {
+          "0": 25,
+          "1": 15
+        },
+        "wall_s": 2.97
+      },
+      {
+        "idx": 37,
+        "circuit": "Gxpi2:0(Gypi2:0)Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_37f56ff4111c40c1",
+        "counts": {
+          "0": 40,
+          "1": 0
+        },
+        "wall_s": 2.047
+      },
+      {
+        "idx": 38,
+        "circuit": "Gxpi2:0(Gypi2:0)Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_7c40505604b74b02",
+        "counts": {
+          "0": 17,
+          "1": 23
+        },
+        "wall_s": 2.696
+      },
+      {
+        "idx": 39,
+        "circuit": "Gypi2:0(Gypi2:0)Gxpi2:0@(0)",
+        "job_id": "oj_job_681aa355e52a4dec",
+        "counts": {
+          "0": 19,
+          "1": 21
+        },
+        "wall_s": 1.904
+      },
+      {
+        "idx": 40,
+        "circuit": "Gypi2:0(Gypi2:0)Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_7a565cd90fbb4e73",
+        "counts": {
+          "0": 40,
+          "1": 0
+        },
+        "wall_s": 1.848
+      },
+      {
+        "idx": 41,
+        "circuit": "Gypi2:0(Gypi2:0)Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_beb2836e818a4a8e",
+        "counts": {
+          "0": 17,
+          "1": 23
+        },
+        "wall_s": 2.864
+      },
+      {
+        "idx": 42,
+        "circuit": "Gypi2:0(Gypi2:0)Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_a5c95b21277f41f5",
+        "counts": {
+          "0": 22,
+          "1": 18
+        },
+        "wall_s": 2.052
+      },
+      {
+        "idx": 43,
+        "circuit": "Gxpi2:0Gxpi2:0(Gypi2:0)Gxpi2:0@(0)",
+        "job_id": "oj_job_82ab0973f5f3425b",
+        "counts": {
+          "0": 18,
+          "1": 22
+        },
+        "wall_s": 2.25
+      },
+      {
+        "idx": 44,
+        "circuit": "Gxpi2:0Gxpi2:0(Gypi2:0)Gypi2:0@(0)",
+        "job_id": "oj_job_d3311e830c2c462b",
+        "counts": {
+          "0": 40,
+          "1": 0
+        },
+        "wall_s": 2.05
+      },
+      {
+        "idx": 45,
+        "circuit": "Gxpi2:0Gxpi2:0(Gypi2:0)Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_37cf255121e349a0",
+        "counts": {
+          "0": 21,
+          "1": 19
+        },
+        "wall_s": 2.964
+      },
+      {
+        "idx": 46,
+        "circuit": "Gxpi2:0Gxpi2:0(Gypi2:0)Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_2af7b959cfa24321",
+        "counts": {
+          "0": 25,
+          "1": 15
+        },
+        "wall_s": 2.981
+      },
+      {
+        "idx": 47,
+        "circuit": "Gxpi2:0Gxpi2:0(Gypi2:0)Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_e48113cd34b547fb",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 1.783
+      },
+      {
+        "idx": 48,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0(Gypi2:0)Gxpi2:0@(0)",
+        "job_id": "oj_job_acc9eeaa814b49e7",
+        "counts": {
+          "0": 40,
+          "1": 0
+        },
+        "wall_s": 2.112
+      },
+      {
+        "idx": 49,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0(Gypi2:0)Gypi2:0@(0)",
+        "job_id": "oj_job_8b5ade7fc1524402",
+        "counts": {
+          "0": 26,
+          "1": 14
+        },
+        "wall_s": 2.856
+      },
+      {
+        "idx": 50,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0(Gypi2:0)Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_5a01884e124a4b15",
+        "counts": {
+          "0": 16,
+          "1": 24
+        },
+        "wall_s": 1.95
+      },
+      {
+        "idx": 51,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0(Gypi2:0)Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_64544333f465431f",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 2.049
+      },
+      {
+        "idx": 52,
+        "circuit": "Gxpi2:0Gxpi2:0Gxpi2:0(Gypi2:0)Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_e9ee7f197e3a4b44",
+        "counts": {
+          "0": 25,
+          "1": 15
+        },
+        "wall_s": 2.043
+      },
+      {
+        "idx": 53,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0(Gypi2:0)Gxpi2:0@(0)",
+        "job_id": "oj_job_867cd9fafe374a03",
+        "counts": {
+          "0": 22,
+          "1": 18
+        },
+        "wall_s": 1.942
+      },
+      {
+        "idx": 54,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0(Gypi2:0)Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_82e1ea05bed34b4c",
+        "counts": {
+          "0": 0,
+          "1": 40
+        },
+        "wall_s": 2.152
+      },
+      {
+        "idx": 55,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0(Gypi2:0)Gxpi2:0Gxpi2:0Gxpi2:0@(0)",
+        "job_id": "oj_job_08639a3ed7214123",
+        "counts": {
+          "0": 20,
+          "1": 20
+        },
+        "wall_s": 2.245
+      },
+      {
+        "idx": 56,
+        "circuit": "Gypi2:0Gypi2:0Gypi2:0(Gypi2:0)Gypi2:0Gypi2:0Gypi2:0@(0)",
+        "job_id": "oj_job_3f995e7ba48d4993",
+        "counts": {
+          "0": 25,
+          "1": 15
+        },
+        "wall_s": 2.052
+      }
+    ]
+  },
+  "sub_4_2_clifford_rb": {
+    "lengths": [
+      1,
+      4,
+      16,
+      64,
+      128
+    ],
+    "sequences_per_length": 3,
+    "shots": 40,
+    "decay": [
+      {
+        "m": 1,
+        "mean_survival": 1.0,
+        "std_survival": 0.0,
+        "sequences": [
+          {
+            "seq": 1,
+            "job_id": "oj_job_c7dc44416dbe446e",
+            "p0_survival": 1.0,
+            "qasm_gates": 10,
+            "wall_s": 3.147
+          },
+          {
+            "seq": 2,
+            "job_id": "oj_job_8e80238198c248ad",
+            "p0_survival": 1.0,
+            "qasm_gates": 6,
+            "wall_s": 3.073
+          },
+          {
+            "seq": 3,
+            "job_id": "oj_job_c90ab426887448c0",
+            "p0_survival": 1.0,
+            "qasm_gates": 2,
+            "wall_s": 2.047
+          }
+        ]
+      },
+      {
+        "m": 4,
+        "mean_survival": 1.0,
+        "std_survival": 0.0,
+        "sequences": [
+          {
+            "seq": 1,
+            "job_id": "oj_job_1db2971a65854b05",
+            "p0_survival": 1.0,
+            "qasm_gates": 16,
+            "wall_s": 2.034
+          },
+          {
+            "seq": 2,
+            "job_id": "oj_job_4c92ad734c934ce8",
+            "p0_survival": 1.0,
+            "qasm_gates": 16,
+            "wall_s": 1.858
+          },
+          {
+            "seq": 3,
+            "job_id": "oj_job_a6350555f01a4132",
+            "p0_survival": 1.0,
+            "qasm_gates": 18,
+            "wall_s": 2.662
+          }
+        ]
+      },
+      {
+        "m": 16,
+        "mean_survival": 1.0,
+        "std_survival": 0.0,
+        "sequences": [
+          {
+            "seq": 1,
+            "job_id": "oj_job_6d29d9ecbb344f44",
+            "p0_survival": 1.0,
+            "qasm_gates": 64,
+            "wall_s": 2.559
+          },
+          {
+            "seq": 2,
+            "job_id": "oj_job_316cd206d01b4955",
+            "p0_survival": 1.0,
+            "qasm_gates": 70,
+            "wall_s": 2.051
+          },
+          {
+            "seq": 3,
+            "job_id": "oj_job_69f7e019a78b4c7c",
+            "p0_survival": 1.0,
+            "qasm_gates": 58,
+            "wall_s": 1.733
+          }
+        ]
+      },
+      {
+        "m": 64,
+        "mean_survival": 1.0,
+        "std_survival": 0.0,
+        "sequences": [
+          {
+            "seq": 1,
+            "job_id": "oj_job_b47481efea484f7a",
+            "p0_survival": 1.0,
+            "qasm_gates": 248,
+            "wall_s": 2.465
+          },
+          {
+            "seq": 2,
+            "job_id": "oj_job_3f3fef5a6fee483d",
+            "p0_survival": 1.0,
+            "qasm_gates": 216,
+            "wall_s": 2.449
+          },
+          {
+            "seq": 3,
+            "job_id": "oj_job_6c50315e9a3a431d",
+            "p0_survival": 1.0,
+            "qasm_gates": 210,
+            "wall_s": 2.052
+          }
+        ]
+      },
+      {
+        "m": 128,
+        "mean_survival": 1.0,
+        "std_survival": 0.0,
+        "sequences": [
+          {
+            "seq": 1,
+            "job_id": "oj_job_f23b63c712514ec0",
+            "p0_survival": 1.0,
+            "qasm_gates": 464,
+            "wall_s": 1.937
+          },
+          {
+            "seq": 2,
+            "job_id": "oj_job_c72bf62683f744b5",
+            "p0_survival": 1.0,
+            "qasm_gates": 460,
+            "wall_s": 2.366
+          },
+          {
+            "seq": 3,
+            "job_id": "oj_job_cafbb6ceaa784630",
+            "p0_survival": 1.0,
+            "qasm_gates": 464,
+            "wall_s": 2.87
+          }
+        ]
+      }
+    ],
+    "fit": {
+      "A": 0.16199,
+      "p_depol": 1.0,
+      "B": 0.83801,
+      "r_clifford": 0.0,
+      "clifford_fidelity": 1.0
+    }
+  },
+  "sub_4_3_dynamic_mbqc": {
+    "shots": 40,
+    "states": [
+      {
+        "state": "|0>",
+        "expected_c2": "0",
+        "job_id": "oj_job_9589bd1a105c4255",
+        "fidelity": 1.0,
+        "counts": {
+          "010": 6,
+          "011": 11,
+          "000": 12,
+          "001": 11
+        },
+        "wall_s": 2.876
+      },
+      {
+        "state": "|1>",
+        "expected_c2": "1",
+        "job_id": "oj_job_c355e50dca994ef1",
+        "fidelity": 1.0,
+        "counts": {
+          "100": 16,
+          "101": 9,
+          "110": 11,
+          "111": 4
+        },
+        "wall_s": 2.315
+      },
+      {
+        "state": "|+>",
+        "expected_c2": "0",
+        "job_id": "oj_job_6d283f536dfb48bf",
+        "fidelity": 1.0,
+        "counts": {
+          "011": 9,
+          "000": 10,
+          "001": 8,
+          "010": 13
+        },
+        "wall_s": 2.257
+      },
+      {
+        "state": "|->",
+        "expected_c2": "1",
+        "job_id": "oj_job_95f85c690c3743c2",
+        "fidelity": 1.0,
+        "counts": {
+          "100": 8,
+          "101": 11,
+          "110": 11,
+          "111": 10
+        },
+        "wall_s": 2.872
+      }
+    ]
+  },
+  "sub_4_4_mqt_mirror": {
+    "widths": [
+      {
+        "qubits": 2,
+        "job_id": "oj_job_a47499a195554b5e",
+        "all_zero_survival": 1.0,
+        "per_qubit_0_fidelity": 1.0,
+        "hw_ms": null,
+        "wall_s": 5.522
+      },
+      {
+        "qubits": 4,
+        "job_id": "oj_job_1c172d8d5f414bf3",
+        "all_zero_survival": 1.0,
+        "per_qubit_0_fidelity": 1.0,
+        "hw_ms": null,
+        "wall_s": 7.389
+      },
+      {
+        "qubits": 8,
+        "job_id": "oj_job_4a1ad7c955ea40a9",
+        "all_zero_survival": 1.0,
+        "per_qubit_0_fidelity": 1.0,
+        "hw_ms": null,
+        "wall_s": 2.715
+      },
+      {
+        "qubits": 16,
+        "job_id": "oj_job_5b5f9a29b4fd410d",
+        "all_zero_survival": 1.0,
+        "per_qubit_0_fidelity": 1.0,
+        "hw_ms": null,
+        "wall_s": 1.989
+      },
+      {
+        "qubits": 32,
+        "job_id": "oj_job_75439568655247be",
+        "all_zero_survival": 1.0,
+        "per_qubit_0_fidelity": 1.0,
+        "hw_ms": null,
+        "wall_s": 2.897
+      }
+    ]
+  },
+  "sub_4_5_entanglement_boundary": {
+    "chsh": {
+      "pairs": [
+        {
+          "pair": "E(0,45)",
+          "a_deg": 0.0,
+          "b_deg": 45.0,
+          "job_id": "oj_job_e15a32dcd3f04faa",
+          "E": 0.7,
+          "counts": {
+            "00": 28,
+            "11": 23,
+            "01": 5,
+            "10": 4
+          },
+          "wall_s": 3.451
+        },
+        {
+          "pair": "E(0,-45)",
+          "a_deg": 0.0,
+          "b_deg": -45.0,
+          "job_id": "oj_job_7218384b711d40d0",
+          "E": 0.7333,
+          "counts": {
+            "00": 29,
+            "11": 23,
+            "01": 5,
+            "10": 3
+          },
+          "wall_s": 3.682
+        },
+        {
+          "pair": "E(90,45)",
+          "a_deg": 90.0,
+          "b_deg": 45.0,
+          "job_id": "oj_job_e0f6d2dbb5c543be",
+          "E": 0.6667,
+          "counts": {
+            "00": 29,
+            "11": 21,
+            "10": 5,
+            "01": 5
+          },
+          "wall_s": 3.784
+        },
+        {
+          "pair": "E(90,-45)",
+          "a_deg": 90.0,
+          "b_deg": -45.0,
+          "job_id": "oj_job_9916f4ff8c1a470d",
+          "E": -0.7,
+          "counts": {
+            "10": 26,
+            "01": 25,
+            "00": 9
+          },
+          "wall_s": 3.632
+        }
+      ],
+      "S_measured": 2.8,
+      "classical_bound": 2.0,
+      "tsirelson_bound": 2.8284,
+      "violates_bell": true
+    },
+    "quantum_volume": {
+      "certified_vq": 1,
+      "widths": [
+        {
+          "qubits": 2,
+          "qv_candidate": 4,
+          "mean_hop": 0.4375,
+          "two_sigma_lower": 0.3591,
+          "ibm_passed": false,
+          "circuits": [
+            {
+              "circuit": 1,
+              "job_id": "oj_job_ea05c2710a7b40ac",
+              "hop": 0.45,
+              "wall_s": 2.993
+            },
+            {
+              "circuit": 2,
+              "job_id": "oj_job_1e9d416a02324ddd",
+              "hop": 0.7,
+              "wall_s": 3.192
+            },
+            {
+              "circuit": 3,
+              "job_id": "oj_job_78145064a8a647b4",
+              "hop": 0.3,
+              "wall_s": 3.15
+            },
+            {
+              "circuit": 4,
+              "job_id": "oj_job_d2d747ad37224145",
+              "hop": 0.3,
+              "wall_s": 2.789
+            }
+          ]
+        },
+        {
+          "qubits": 3,
+          "qv_candidate": 8,
+          "mean_hop": 0.3563,
+          "two_sigma_lower": 0.2805,
+          "ibm_passed": false,
+          "circuits": [
+            {
+              "circuit": 1,
+              "job_id": "oj_job_d2ff54e837e54e76",
+              "hop": 0.125,
+              "wall_s": 3.489
+            },
+            {
+              "circuit": 2,
+              "job_id": "oj_job_9500e98715ad43f8",
+              "hop": 0.6,
+              "wall_s": 2.574
+            },
+            {
+              "circuit": 3,
+              "job_id": "oj_job_dd8c4d111acc4c82",
+              "hop": 0.55,
+              "wall_s": 2.95
+            },
+            {
+              "circuit": 4,
+              "job_id": "oj_job_522ff7bfe5154d34",
+              "hop": 0.15,
+              "wall_s": 2.663
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
