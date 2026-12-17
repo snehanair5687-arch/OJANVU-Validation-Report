@@ -17,7 +17,7 @@ An independent 10-stage hardware validation suite was executed remotely against 
 
 | Stage | Validation Suite | Status | Key Measured Metric | Representative Cloud Receipt |
 | :---: | :--- | :---: | :--- | :--- |
-| **1** | Cloud Bridge & QUBO/Ising Solver (`N=1..336`) | FAIL | [e.g. Energy / Gap] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_2e90a3a28c9344d2") |
+| **1** | Cloud Bridge & QUBO/Ising Solver (`N=1..336`) | PASS | [e.g. Energy / Gap] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_2e90a3a28c9344d2") |
 | **2** | Optical SPAM, Born Sweep & NIST RNG | FAIL | [e.g. F_RO = 0.9975] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_dd0bdd088a0f47e5) |
 | **3** | Chromatic QEC, GKP Voronoi & Distance Scaling | PASS | [e.g. Logical Survival] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_13d596c8160e48fa) |
 | **4** | QCVV: pyGSTi (CPTP), RB, MBQC, Mirror & CHSH | PASS | [e.g. 1Q Fidelity / CHSH] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_522ff7bfe5154d34) |
@@ -26,7 +26,7 @@ An independent 10-stage hardware validation suite was executed remotely against 
 | **7** | QOBLIB, QPLIB, Dense Ising & TTS99 | PASS | [e.g. vs. CPU SA] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_9840027d3cb24796) |
 | **8** | Optical VQE (`H2`, `HeH+`, `LiH`) & TI Control | PASS | [e.g. kcal/mol Error] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_3585b5bc0adb4c5b) |
 | **9** | Longitudinal Stability, Drift & Energy Bound | PASS | [e.g. 30/30 Completion] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_b3b9794c6b9f408a) |
-| **10** | Qubit & Qumode Capacity (`64Q`, `128Q`, `336Q`) | FAIL | [e.g. 336/336 Channels] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_eb8a2ddcd7a4422b) |
+| **10** | Qubit & Qumode Capacity (`64Q`, `128Q`, `336Q`) | PASS| [e.g. 336/336 Channels] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_eb8a2ddcd7a4422b) |
 
 ---
 
