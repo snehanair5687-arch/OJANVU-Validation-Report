@@ -57,3 +57,14 @@ python3 run_validation.py --stages all
 - Official Benchmarks & Whitepaper: https://www.ojanvu.com/research/whitepapers/
   External Validations Hub: https://www.ojanvu.com/research/validations/
 
+## BibTeX Citation
+
+```bibtex
+@misc{ojanvu_planck2_validation_2026,
+  title        = {Ojanvu Planck 2: 10-Stage Room-Temperature Quantum Hardware Validation Suite},
+  author       = {{Ojanvu Quantum Labs}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/ojanvuquantumlabs/Validation_Scripts}},
+  note         = {Live hardware cloud: https://cloud.ojanvu.com | Public SHA-256 verifier: https://cloud.ojanvu.com/verify}
+}
+```
