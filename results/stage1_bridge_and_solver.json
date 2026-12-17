@@ -1,9 +1,9 @@
 {
-  "timestamp_utc": "2026-12-17T15:47:18.209477+00:00",
+  "timestamp_utc": "2026-12-17T17:05:03.549059+00:00",
   "api_base": "https://api.ojanvu.com",
   "studio_url": "https://studio.ojanvu.com/",
   "device_id": "auto",
-  "stage1_passed": false,
+  "stage1_passed": true,
   "checks": [
     {
       "name": "1.1 Device & Studio Deployment",
@@ -22,8 +22,8 @@
         "qubits": 336,
         "status": "ONLINE",
         "optical_status": "PASS",
-        "total_jobs": 15160,
-        "last_heartbeat": "2026-12-17T15:47:01Z",
+        "total_jobs": 15424,
+        "last_heartbeat": "2026-12-17T17:04:47Z",
         "is_physically_present": true,
         "native_gates": [
           "i",
@@ -67,16 +67,16 @@
     },
     {
       "name": "1.2 Bell-2Q Pure Optical & qec_telemetry",
-      "passed": false,
-      "job_id": "oj_job_ed7ef10721ce42bd",
+      "passed": true,
+      "job_id": "oj_job_c980d3d0c59d4bc0",
       "status": "COMPLETED",
-      "wall_s": 2.448,
+      "wall_s": 3.456,
       "architecture": null,
       "qec_enabled": null,
       "qec_telemetry": {},
       "counts": {
-        "11": 25,
-        "00": 15
+        "11": 19,
+        "00": 21
       },
       "bell_parity": 1.0,
       "hw_elapsed_ms": null
@@ -86,9 +86,9 @@
       "n": 32,
       "shots": 20,
       "passed": true,
-      "job_id": "oj_job_206aa8ecd9b74bcc",
+      "job_id": "oj_job_547ee39698824132",
       "status": "COMPLETED",
-      "cloud_wall_s": 2.048,
+      "cloud_wall_s": 2.212,
       "raw_command": null,
       "solver": "Ojanvu Planck 2",
       "m_edges": 249,
@@ -104,37 +104,37 @@
       "n": 32,
       "shots": 20,
       "passed": true,
-      "job_id": "oj_job_4a0d28c737a3492a",
+      "job_id": "oj_job_aa1c7e388ae240e2",
       "status": "COMPLETED",
-      "cloud_wall_s": 2.588,
+      "cloud_wall_s": 2.509,
       "raw_command": null,
       "solver": "Ojanvu Planck 2",
       "reported_energy": -119.144,
       "verified_scalar_energy": -119.144,
       "energy_abs_diff": 0.0,
       "sa_ref_energy": -119.144,
-      "sa_ref_ms": 169.94,
+      "sa_ref_ms": 95.88,
       "gap_vs_sa_pct": 0.0,
       "magnetization": 0.0625,
-      "hw_time_ms": 453
+      "hw_time_ms": 454
     },
     {
       "name": "1.5 Cloud Native N=336 QUBO",
       "n": 336,
       "shots": 15,
       "passed": true,
-      "job_id": "oj_job_2e90a3a28c9344d2",
+      "job_id": "oj_job_b8d784fbe7bd403b",
       "status": "COMPLETED",
-      "cloud_wall_s": 6.342,
+      "cloud_wall_s": 4.685,
       "raw_command": null,
       "solver": "Ojanvu Planck 2",
       "m_edges": 28019,
-      "reported_energy": -15189.0,
-      "verified_scalar_energy": -15189.0,
+      "reported_energy": -15154.0,
+      "verified_scalar_energy": -15154.0,
       "energy_abs_diff": 0.0,
-      "cut_value": 15189,
-      "atos_beta": 1.0759,
-      "hw_time_ms": 601
+      "cut_value": 15154,
+      "atos_beta": 1.044,
+      "hw_time_ms": 623
     }
   ]
 }
