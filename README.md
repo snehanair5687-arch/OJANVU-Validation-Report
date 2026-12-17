@@ -50,7 +50,10 @@ python3 run_validation.py --stages all
 
 ## 5. Official Links
 - **Ojanvu Quantum Labs:** https://www.ojanvu.com
+- Hardware: Ojanvu Planck 2 (Room-Temperature Quantum Computer)
 - **Ojanvu Quantum Cloud:** https://cloud.ojanvu.com
 - **Public SHA-256 Receipt Verifier:** https://cloud.ojanvu.com/verify
 - **Testing & Validation Reports Hub:** https://www.ojanvu.com/research/validations/
+- Official Benchmarks & Whitepaper: https://www.ojanvu.com/research/whitepapers/
+  External Validations Hub: https://www.ojanvu.com/research/validations/
 
