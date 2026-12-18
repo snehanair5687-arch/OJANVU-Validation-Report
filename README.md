@@ -20,7 +20,7 @@ Final Validation Result: 10/10 STAGES PASSED – 100% SUCCESS.
 | Stage | Validation Suite | Status | Key Measured Metric | Representative Cloud Receipt |
 | :---: | :--- | :---: | :--- | :--- |
 | **1** | Cloud Bridge & QUBO/Ising Solver (`N=1..336`) | PASS | Cloud Bridge & QUBO/Ising Solver (N=1..336) | [oj_job_2e90a3a28c9344d2](https://cloud.ojanvu.com/verify?job=oj_job_2e90a3a28c9344d2) |
-| **2** | Optical SPAM, Born Sweep & NIST RNG | PASS | [e.g. F_RO = 0.9975] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_de368f8a36664d5d) |
+| **2** | Optical SPAM, Born Sweep & NIST RNG | PASS | [Optical SPAM, Born Sweep & NIST SP 800-90B/22] | [oj_job_de368f8a36664d5d](https://cloud.ojanvu.com/verify?job=oj_job_de368f8a36664d5d) |
 | **3** | Chromatic QEC, GKP Voronoi & Distance Scaling | PASS | [e.g. Logical Survival] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_13d596c8160e48fa) |
 | **4** | QCVV: pyGSTi (CPTP), RB, MBQC, Mirror & CHSH | PASS | [e.g. 1Q Fidelity / CHSH] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_522ff7bfe5154d34) |
 | **5** | Open Gate Suites (QASMBench, QED-C, MQT) | PASS | [e.g. Mean Hellinger] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_a8b3ea366a1b45ec) |
