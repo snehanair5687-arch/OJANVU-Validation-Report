@@ -17,11 +17,11 @@ An independent 10-stage hardware validation suite was executed remotely against 
 
 | Stage | Validation Suite | Status | Key Measured Metric | Representative Cloud Receipt |
 | :---: | :--- | :---: | :--- | :--- |
-| **1** | Cloud Bridge & QUBO/Ising Solver (`N=1..336`) | PASS | [e.g. Energy / Gap] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_2e90a3a28c9344d2") |
+| **1** | Cloud Bridge & QUBO/Ising Solver (`N=1..336`) | PASS | [e.g. Energy / Gap] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_2e90a3a28c9344d2) |
 | **2** | Optical SPAM, Born Sweep & NIST RNG | FAIL | [e.g. F_RO = 0.9975] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_dd0bdd088a0f47e5) |
 | **3** | Chromatic QEC, GKP Voronoi & Distance Scaling | PASS | [e.g. Logical Survival] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_13d596c8160e48fa) |
 | **4** | QCVV: pyGSTi (CPTP), RB, MBQC, Mirror & CHSH | PASS | [e.g. 1Q Fidelity / CHSH] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_522ff7bfe5154d34) |
-| **5** | Open Gate Suites (QASMBench, QED-C, MQT) | PASS | [e.g. Mean Hellinger] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_a8b3ea366a1b45ec") |
+| **5** | Open Gate Suites (QASMBench, QED-C, MQT) | PASS | [e.g. Mean Hellinger] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_a8b3ea366a1b45ec) |
 | **6** | TNO-Quantum Q-Score (`N=16..336`) | PASS | [e.g. Max Q-Score] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_92c178e3890246db) |
 | **7** | QOBLIB, QPLIB, Dense Ising & TTS99 | PASS | [e.g. vs. CPU SA] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_9840027d3cb24796) |
 | **8** | Optical VQE (`H2`, `HeH+`, `LiH`) & TI Control | PASS | [e.g. kcal/mol Error] | [oj_job_xxxxxxxx](https://cloud.ojanvu.com/verify?job=oj_job_3585b5bc0adb4c5b) |
