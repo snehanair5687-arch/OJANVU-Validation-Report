@@ -1,0 +1,621 @@
+{
+  "timestamp_utc": "2026-12-18T16:15:36.839728+00:00",
+  "api_base": "https://api.ojanvu.com",
+  "device_id": "qpu_254f9eac3455",
+  "total_runtime_s": 71.5,
+  "sub_2_1_spam": {
+    "shots_per_state": 200,
+    "spam_0": {
+      "job_id": "oj_job_d6404df9d37c4b9b",
+      "counts": {
+        "0": 200
+      },
+      "p0_given_0": 1.0,
+      "p1_given_0": 0.0,
+      "qec_telemetry": null,
+      "wall_s": 2.659
+    },
+    "spam_1": {
+      "job_id": "oj_job_bf4c4a82eb504865",
+      "counts": {
+        "1": 200
+      },
+      "p1_given_1": 1.0,
+      "p0_given_1": 0.0,
+      "qec_telemetry": null,
+      "wall_s": 2.556
+    },
+    "confusion_matrix": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "assignment_fidelity_f_ro": 1.0,
+    "readout_error": 0.0,
+    "asymmetry": 0.0
+  },
+  "sub_2_2_born_sweep": {
+    "angles_deg": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180
+    ],
+    "shots_per_point": 60,
+    "r2": 0.989579,
+    "rmse": 0.038066,
+    "mae": 0.026426,
+    "mean_signed_bias": -0.014103,
+    "max_abs_err": 0.07978,
+    "total_chromatic_faults_rejected": 0,
+    "points": [
+      {
+        "angle_deg": 0,
+        "job_id": "oj_job_60e524aab8564031",
+        "counts": {
+          "0": 60
+        },
+        "p1_measured": 0.0,
+        "p1_ideal": 0.0,
+        "signed_bias": 0.0,
+        "abs_err": 0.0,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.565
+      },
+      {
+        "angle_deg": 15,
+        "job_id": "oj_job_eb0d5c166d7e490f",
+        "counts": {
+          "0": 59,
+          "1": 1
+        },
+        "p1_measured": 0.016667,
+        "p1_ideal": 0.017037,
+        "signed_bias": -0.00037,
+        "abs_err": 0.00037,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.595
+      },
+      {
+        "angle_deg": 30,
+        "job_id": "oj_job_a1359b4e544747e4",
+        "counts": {
+          "0": 57,
+          "1": 3
+        },
+        "p1_measured": 0.05,
+        "p1_ideal": 0.066987,
+        "signed_bias": -0.016987,
+        "abs_err": 0.016987,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.617
+      },
+      {
+        "angle_deg": 45,
+        "job_id": "oj_job_64b8ec87489d44ec",
+        "counts": {
+          "0": 56,
+          "1": 4
+        },
+        "p1_measured": 0.066667,
+        "p1_ideal": 0.146447,
+        "signed_bias": -0.07978,
+        "abs_err": 0.07978,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.874
+      },
+      {
+        "angle_deg": 60,
+        "job_id": "oj_job_fc3ab43d856a4572",
+        "counts": {
+          "0": 48,
+          "1": 12
+        },
+        "p1_measured": 0.2,
+        "p1_ideal": 0.25,
+        "signed_bias": -0.05,
+        "abs_err": 0.05,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.458
+      },
+      {
+        "angle_deg": 75,
+        "job_id": "oj_job_b44ae5e30f254840",
+        "counts": {
+          "0": 35,
+          "1": 25
+        },
+        "p1_measured": 0.416667,
+        "p1_ideal": 0.37059,
+        "signed_bias": 0.046076,
+        "abs_err": 0.046076,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.49
+      },
+      {
+        "angle_deg": 90,
+        "job_id": "oj_job_0f9e936a8a3341d1",
+        "counts": {
+          "0": 28,
+          "1": 32
+        },
+        "p1_measured": 0.533333,
+        "p1_ideal": 0.5,
+        "signed_bias": 0.033333,
+        "abs_err": 0.033333,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.53
+      },
+      {
+        "angle_deg": 105,
+        "job_id": "oj_job_aaf00065997a4672",
+        "counts": {
+          "0": 26,
+          "1": 34
+        },
+        "p1_measured": 0.566667,
+        "p1_ideal": 0.62941,
+        "signed_bias": -0.062743,
+        "abs_err": 0.062743,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.764
+      },
+      {
+        "angle_deg": 120,
+        "job_id": "oj_job_8ab4b3bfbe9147b0",
+        "counts": {
+          "0": 18,
+          "1": 42
+        },
+        "p1_measured": 0.7,
+        "p1_ideal": 0.75,
+        "signed_bias": -0.05,
+        "abs_err": 0.05,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.553
+      },
+      {
+        "angle_deg": 135,
+        "job_id": "oj_job_771bb97599b34e5b",
+        "counts": {
+          "0": 9,
+          "1": 51
+        },
+        "p1_measured": 0.85,
+        "p1_ideal": 0.853553,
+        "signed_bias": -0.003553,
+        "abs_err": 0.003553,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.881
+      },
+      {
+        "angle_deg": 150,
+        "job_id": "oj_job_2c9f7e783ec04cc3",
+        "counts": {
+          "0": 4,
+          "1": 56
+        },
+        "p1_measured": 0.933333,
+        "p1_ideal": 0.933013,
+        "signed_bias": 0.000321,
+        "abs_err": 0.000321,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 1.941
+      },
+      {
+        "angle_deg": 165,
+        "job_id": "oj_job_d9a02d0decc942cd",
+        "counts": {
+          "0": 1,
+          "1": 59
+        },
+        "p1_measured": 0.983333,
+        "p1_ideal": 0.982963,
+        "signed_bias": 0.00037,
+        "abs_err": 0.00037,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 2.138
+      },
+      {
+        "angle_deg": 180,
+        "job_id": "oj_job_fac321dd56e948f7",
+        "counts": {
+          "1": 60
+        },
+        "p1_measured": 1.0,
+        "p1_ideal": 1.0,
+        "signed_bias": 0.0,
+        "abs_err": 0.0,
+        "chromatic_faults_rejected": 0,
+        "mean_abs_delta_q": null,
+        "hw_ms": null,
+        "wall_s": 1.951
+      }
+    ]
+  },
+  "sub_2_3_hadamard_bitstream": {
+    "n_raw_bits": 2048,
+    "raw_ones": 939,
+    "raw_p1": 0.458496,
+    "n_vn_bits": 501,
+    "vn_ones": 265,
+    "vn_p1": 0.528942,
+    "raw_1byte_per_bit_file": "C:\\Users\\SNEHA\\Validation_Scripts-main\\results\\stage2_raw_optical_2048bits_1byte_per_bit.bin",
+    "raw_packed_file": "C:\\Users\\SNEHA\\Validation_Scripts-main\\results\\stage2_raw_optical_2048bits_packed.bin",
+    "vn_1byte_per_bit_file": "C:\\Users\\SNEHA\\Validation_Scripts-main\\results\\stage2_vn_debiased_bits.bin",
+    "aggregate_qec_telemetry": {
+      "total_measurements": 0,
+      "chromatic_faults_rejected": 0,
+      "gkp_syndromes_in_voronoi": 0
+    },
+    "blocks": [
+      {
+        "block": 1,
+        "job_id": "oj_job_e8e7854518ef4d65",
+        "ones": 60,
+        "zeros": 68,
+        "hw_ms": null,
+        "wall_s": 1.933,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 2,
+        "job_id": "oj_job_5e9bc1a0bbe64a69",
+        "ones": 53,
+        "zeros": 75,
+        "hw_ms": null,
+        "wall_s": 2.98,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 3,
+        "job_id": "oj_job_a6ed73426fc649b6",
+        "ones": 56,
+        "zeros": 72,
+        "hw_ms": null,
+        "wall_s": 2.317,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 4,
+        "job_id": "oj_job_737d4b07d3c34e0f",
+        "ones": 52,
+        "zeros": 76,
+        "hw_ms": null,
+        "wall_s": 1.973,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 5,
+        "job_id": "oj_job_f43b316700324613",
+        "ones": 50,
+        "zeros": 78,
+        "hw_ms": null,
+        "wall_s": 3.072,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 6,
+        "job_id": "oj_job_678771bac03843a3",
+        "ones": 73,
+        "zeros": 55,
+        "hw_ms": null,
+        "wall_s": 1.845,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 7,
+        "job_id": "oj_job_4e54c50cc1fc4351",
+        "ones": 61,
+        "zeros": 67,
+        "hw_ms": null,
+        "wall_s": 1.827,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 8,
+        "job_id": "oj_job_b5896d9b17b64a1f",
+        "ones": 55,
+        "zeros": 73,
+        "hw_ms": null,
+        "wall_s": 1.933,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 9,
+        "job_id": "oj_job_ba555bb345cd433c",
+        "ones": 57,
+        "zeros": 71,
+        "hw_ms": null,
+        "wall_s": 1.956,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 10,
+        "job_id": "oj_job_83b0415cc18e401a",
+        "ones": 66,
+        "zeros": 62,
+        "hw_ms": null,
+        "wall_s": 1.74,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 11,
+        "job_id": "oj_job_c3bfacb80e104813",
+        "ones": 66,
+        "zeros": 62,
+        "hw_ms": null,
+        "wall_s": 1.947,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 12,
+        "job_id": "oj_job_992b1ea80f114178",
+        "ones": 63,
+        "zeros": 65,
+        "hw_ms": null,
+        "wall_s": 1.944,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 13,
+        "job_id": "oj_job_3b9097379fa4474c",
+        "ones": 61,
+        "zeros": 67,
+        "hw_ms": null,
+        "wall_s": 1.945,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 14,
+        "job_id": "oj_job_2bc4acf890e740aa",
+        "ones": 49,
+        "zeros": 79,
+        "hw_ms": null,
+        "wall_s": 2.245,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 15,
+        "job_id": "oj_job_2272bfc756014eed",
+        "ones": 55,
+        "zeros": 73,
+        "hw_ms": null,
+        "wall_s": 2.252,
+        "qec_telemetry": {}
+      },
+      {
+        "block": 16,
+        "job_id": "oj_job_de368f8a36664d5d",
+        "ones": 62,
+        "zeros": 66,
+        "hw_ms": null,
+        "wall_s": 1.951,
+        "qec_telemetry": {}
+      }
+    ]
+  },
+  "sub_2_4_nist_assessment": {
+    "official_sp800_90b_raw": {
+      "skipped": true,
+      "returncode": null,
+      "estimates": {}
+    },
+    "official_sp800_90b_vn": {
+      "skipped": true,
+      "returncode": null,
+      "estimates": {}
+    },
+    "official_sp800_90b_vn_iid": {
+      "skipped": true
+    },
+    "health_tests_raw": {
+      "rct": {
+        "max_run_observed": 9,
+        "cutoff_C": 24,
+        "h_used": 0.885,
+        "pass": true
+      },
+      "apt": {
+        "window_size": 1024,
+        "max_symbol_count": 564,
+        "p_max_bound": 0.5415,
+        "windows": [
+          {
+            "window_start": 0,
+            "target_symbol": 0,
+            "count": 564,
+            "W": 1024
+          },
+          {
+            "window_start": 1024,
+            "target_symbol": 0,
+            "count": 545,
+            "W": 1024
+          }
+        ]
+      }
+    },
+    "sp800_22_raw": {
+      "n_bits": 2048,
+      "passed": 4,
+      "total": 10,
+      "tests": [
+        {
+          "test": "Monobit Frequency",
+          "p_value": 0.000172,
+          "pass_0_01": false,
+          "ones_frac": 0.4585
+        },
+        {
+          "test": "Block Frequency (M=64)",
+          "blocks": 32,
+          "p_value": 0.007266,
+          "pass_0_01": false
+        },
+        {
+          "test": "Runs",
+          "v_obs": 1037,
+          "p_value": 0.372129,
+          "pass_0_01": true
+        },
+        {
+          "test": "Longest Run of Ones (M=8)",
+          "bins": [
+            67,
+            103,
+            48,
+            38
+          ],
+          "p_value": 0.054516,
+          "pass_0_01": true
+        },
+        {
+          "test": "DFT (Spectral)",
+          "N1": 978,
+          "N0": 972.8,
+          "p_value": 0.291682,
+          "pass_0_01": true
+        },
+        {
+          "test": "Cumulative Sums (Fwd)",
+          "z": 170,
+          "p_value": 0.000345,
+          "pass_0_01": false
+        },
+        {
+          "test": "Cumulative Sums (Rev)",
+          "z": 170,
+          "p_value": 0.000345,
+          "pass_0_01": false
+        },
+        {
+          "test": "Serial (m=2, p1)",
+          "p_value": 0.000749,
+          "pass_0_01": false
+        },
+        {
+          "test": "Serial (m=2, p2)",
+          "p_value": 0.595883,
+          "pass_0_01": true
+        },
+        {
+          "test": "Approximate Entropy (m=2)",
+          "apen": 0.689069,
+          "p_value": 0.002207,
+          "pass_0_01": false
+        }
+      ]
+    },
+    "sp800_22_vn": {
+      "n_bits": 501,
+      "passed": 10,
+      "total": 10,
+      "tests": [
+        {
+          "test": "Monobit Frequency",
+          "p_value": 0.195105,
+          "pass_0_01": true,
+          "ones_frac": 0.52894
+        },
+        {
+          "test": "Block Frequency (M=32)",
+          "blocks": 15,
+          "p_value": 0.104568,
+          "pass_0_01": true
+        },
+        {
+          "test": "Runs",
+          "v_obs": 239,
+          "p_value": 0.339188,
+          "pass_0_01": true
+        },
+        {
+          "test": "Longest Run of Ones (M=8)",
+          "bins": [
+            10,
+            20,
+            16,
+            16
+          ],
+          "p_value": 0.38955,
+          "pass_0_01": true
+        },
+        {
+          "test": "DFT (Spectral)",
+          "N1": 236,
+          "N0": 238.0,
+          "p_value": 0.418105,
+          "pass_0_01": true
+        },
+        {
+          "test": "Cumulative Sums (Fwd)",
+          "z": 32,
+          "p_value": 0.305596,
+          "pass_0_01": true
+        },
+        {
+          "test": "Cumulative Sums (Rev)",
+          "z": 47,
+          "p_value": 0.071492,
+          "pass_0_01": true
+        },
+        {
+          "test": "Serial (m=2, p1)",
+          "p_value": 0.231524,
+          "pass_0_01": true
+        },
+        {
+          "test": "Serial (m=2, p2)",
+          "p_value": 0.26403,
+          "pass_0_01": true
+        },
+        {
+          "test": "Approximate Entropy (m=2)",
+          "apen": 0.687924,
+          "p_value": 0.264125,
+          "pass_0_01": true
+        }
+      ]
+    },
+    "note": "Vendor self-assessment on 2,048 live optical bits; pass --full-qrng for 1,000,000-bit /v1/qrng NIST audit."
+  }
+}
